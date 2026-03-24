@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Courses</title><style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+}
+
+header {
+  background: #1e3a8a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.course-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.course-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.course-content {
+  padding: 20px;
+}
+
+.course-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.course-desc {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background: #1d4ed8;
+}
+
+footer {
+  margin-top: 60px;
+  padding: 20px;
+  text-align: center;
+  background: #111827;
+  color: white;
+}
+</style></head><body><header>
+  Popular Online Courses
+</header><div class="container">
+  <div class="course-grid"><!-- Course 1 -->
+<div class="course-card">
+  <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f" alt="AI">
+  <div class="course-content">
+    <div class="course-title">Artificial Intelligence</div>
+    <div class="course-desc">Learn machine learning, deep learning and build smart applications.</div>
+    <a href="#" class="btn">View Course</a>
+  </div>
+</div>
+
+<!-- Course 2 -->
+<div class="course-card">
+  <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935" alt="Python">
+  <div class="course-content">
+    <div class="course-title">Python Programming</div>
+    <div class="course-desc">Master Python for web development, automation and data analysis.</div>
+    <a href="#" class="btn">View Course</a>
+  </div>
+</div>
+
+<!-- Course 3 -->
+<div class="course-card">
+  <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b" alt="Cybersecurity">
+  <div class="course-content">
+    <div class="course-title">Cybersecurity</div>
+    <div class="course-desc">Protect systems and learn ethical hacking and network security.</div>
+    <a href="#" class="btn">View Course</a>
+  </div>
+</div>
+
+<!-- Course 4 -->
+<div class="course-card">
+  <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d" alt="UI UX">
+  <div class="course-content">
+    <div class="course-title">UI / UX Design</div>
+    <div class="course-desc">Design modern and user‑friendly websites and mobile apps.</div>
+    <a href="#" class="btn">View Course</a>
+  </div>
+</div>
+
+  </div>
+</div><footer>
+  © 2025 Online Learning Platform
+</footer></body>
+</html>
